@@ -1,5 +1,7 @@
 # Legal Git v1 — le moteur de documents juridiques versionnés
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/zengdard/legal-git-v1)
+
 **Versioned legal-document engine.** Un moteur de données pour vos textes
 juridiques — contrats, conditions générales (CGU/CGV), textes réglementaires
 — avec des **versions immuables, des diffs exacts et une API REST**.
