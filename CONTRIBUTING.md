@@ -42,4 +42,4 @@ La CI rejette toute PR dont un test échoue.
 
 Ouvrez une issue avec : version du moteur, SGBD, extrait minimal
 reproductible, comportement attendu. Les problèmes de sécurité se
-réalisent en privé via https://app.hypetf.com.
+réalisent en privé via https://app.lexgit.fr.

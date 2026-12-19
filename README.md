@@ -12,7 +12,7 @@ lifecycle, plateforme de T&C, base documentaire de conformité.
 > legal texts in a faithful hierarchy, versions them immutably, diffs
 > any two versions exactly, and serves everything over a REST API.
 > The V2 semantic layer (graph, candidate rules, review workflow) powers
-> the hosted edition at https://app.hypetf.com.
+> the hosted edition at https://app.lexgit.fr.
 
 ## Pourquoi ce moteur
 

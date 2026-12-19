@@ -27,7 +27,7 @@ Conçue pour les organisations dont le chiffre d'affaires annuel excède
   annotations AST (obligations, permissions, prohibitions, définitions,
   délais), candidats de règles avec workflow de revue audité, moteur
   d'impacts version-scopé — le cœur du produit hébergé
-  https://app.hypetf.com.
+  https://app.lexgit.fr.
 - **Accompagnement intégration** : connecteur pour vos sources internes
   (contrats, CGU), revue d'architecture, formation des équipes.
 
@@ -37,6 +37,6 @@ sous Apache-2.0, sans obligation — les contributions retour sont
 
 ## Contact
 
-Écrivez à l'équipe via https://app.hypetf.com — décrivez votre système
+Écrivez à l'équipe via https://app.lexgit.fr — décrivez votre système
 interne (volumes, sources, intégrations) et nous répondons avec une
 proposition sous 5 jours ouvrés.

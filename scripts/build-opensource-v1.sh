@@ -126,7 +126,7 @@ cfg = re.sub(
     r"\n    # V2 reviewer/admin API keys:.*?v2_api_keys: str = \"\"\n",
     "\n", cfg, flags=re.S)
 cfg = re.sub(
-    r"\n    # Web console .*?google_redirect_base: str = \"https://app\.hypetf\.com\"\n",
+    r"\n    # Web console .*?google_redirect_base: str = \"https://app\.lexgit\.fr\"\n",
     "\n", cfg, flags=re.S)
 (dist / "app/config.py").write_text(cfg)
 
